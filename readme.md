@@ -2,28 +2,30 @@
   <img src="https://i.ibb.co/zXPbN7F/matrix-rain.gif" alt="Matrix Rain" width="100%" />
 </p>
 
-```bash
-██╗████████╗██╗███╗   ███╗██████╗ ███████╗██████╗ ██╗ █████╗ ██╗     ██╗  ██╗
-██║╚══██╔══╝██║████╗ ████║██╔══██╗██╔════╝██╔══██╗██║██╔══██╗██║     ██║ ██╔╝
-██║   ██║   ██║██╔████╔██║██████╔╝█████╗  ██████╔╝██║███████║██║     █████╔╝ 
-██║   ██║   ██║██║╚██╔╝██║██╔═══╝ ██╔══╝  ██╔═══╝ ██║██╔══██║██║     ██╔═██╗ 
-██║   ██║   ██║██║ ╚═╝ ██║██║     ███████╗██║     ██║██║  ██║███████╗██║  ██╗
-╚═╝   ╚═╝   ╚═╝╚═╝     ╚═╝╚═╝     ╚══════╝╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
-<h1 align="center"> 🕶️ ITinfinite — Offensive Technology </h1> <p align="center"> <i>"Unleash the power of convergence. Securing, scaling & supercharging IT for forward-thinking startups."</i> </p>
+```txt
+██╗███╗   ███╗██████╗ ███████╗██████╗ ██╗ █████╗ ██╗     ██╗  ██╗██╗  ██╗
+██║████╗ ████║██╔══██╗██╔════╝██╔══██╗██║██╔══██╗██║     ██║ ██╔╝██║ ██╔╝
+██║██╔████╔██║██████╔╝█████╗  ██████╔╝██║███████║██║     █████╔╝ █████╔╝ 
+██║██║╚██╔╝██║██╔═══╝ ██╔══╝  ██╔═══╝ ██║██╔══██║██║     ██╔═██╗ ██╔═██╗ 
+██║██║ ╚═╝ ██║██║     ███████╗██║     ██║██║  ██║███████╗██║  ██╗██║  ██╗
+╚═╝╚═╝     ╚═╝╚═╝     ╚══════╝╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
+🕶️ ITinfinite — Offensive Technology
+"Unleash the power of convergence. Securing, scaling & supercharging IT for forward-thinking startups."
+
 🕸️ Live Demo
-sh
+bash
 Copy code
-> curl -s https://imperialx1104.github.io/ITInfinite/
+curl -s https://imperialx1104.github.io/ITInfinite/
 🔗 Live Site
 
 ⚡ Repo Access
-sh
+bash
 Copy code
-> git clone https://github.com/ImperialX1104/ITInfinite.git
+git clone https://github.com/ImperialX1104/ITInfinite.git
 💾 GitHub Repository
 
 🔎 Reconnaissance
-sh
+bash
 Copy code
 tree ITInfinite/ -L 2
 go
@@ -47,7 +49,7 @@ ITInfinite/
 ├── service.html
 └── team.html
 🛡️ Tech Arsenal
-sh
+txt
 Copy code
 [+] HTML5        → structural backbone
 [+] CSS3         → dark theme, stealth mode
@@ -56,15 +58,15 @@ Copy code
 [+] Responsive   → grid-based ops
 [+] GitHubPages  → static deployment
 ⚙️ Deploy & Customize
-sh
+bash
 Copy code
 git clone https://github.com/ImperialX1104/ITInfinite.git
 cd ITInfinite
 open index.html
 📡 Contact Node
-sh
+bash
 Copy code
-> ping imperialx1104
+ping imperialx1104
 📱 +91 9650519521
 
 📧 imperialx1104@gmail.com
@@ -72,9 +74,8 @@ Copy code
 🔗 Facebook | Instagram | Twitter
 
 📜 License
-sh
+txt
 Copy code
 # Proprietary business code
 # Request explicit permission for re-use
-<p align="center"> <img src="https://i.ibb.co/VN7HQ4N/hacker-terminal.gif" width="90%" alt="Hacker Terminal"/> </p>
-<p align="center"> <i>// Offensive Technology × ITinfinite //</i> <br> <b>Disrupt | Defend | Scale | Collaborate</b> </p> ```
+<p align="center"> <img src="https://i.ibb.co/VN7HQ4N/hacker-terminal.gif" width="90%" alt="Hacker Terminal"/> </p> <p align="center"> <i>// Offensive Technology × ITinfinite //</i> <br> <b>Disrupt | Defend | Scale | Collaborate</b> </p> ```
