@@ -1,5 +1,3 @@
-A README.md styled for cybersecurity professionals is provided below, drawing on your screenshots and including both the live demo and repo link for ITinfinite:[1][2][3][4][5]
-
 ***
 
 ```txt
