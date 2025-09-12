@@ -2,7 +2,6 @@
   <img src="https://i.ibb.co/zXPbN7F/matrix-rain.gif" alt="Matrix Rain" width="100%" />
 </p>
 
-```txt
 ██╗███╗   ███╗██████╗ ███████╗██████╗ ██╗ █████╗ ██╗     ██╗  ██╗██╗  ██╗
 ██║████╗ ████║██╔══██╗██╔════╝██╔══██╗██║██╔══██╗██║     ██║ ██╔╝██║ ██╔╝
 ██║██╔████╔██║██████╔╝█████╗  ██████╔╝██║███████║██║     █████╔╝ █████╔╝ 
@@ -26,6 +25,7 @@
 nginx
 Copy code
 tree ITInfinite/ -L 2
+
 🛡️ Tech Arsenal
 ⚡ HTML5 → structural backbone
 
@@ -56,4 +56,4 @@ open index.html
 Proprietary business code.
 Request explicit permission for re-use.
 
-<p align="center"> <img src="https://i.ibb.co/VN7HQ4N/hacker-terminal.gif" width="90%" alt="Hacker Terminal"/> </p> <p align="center"> <i>// Offensive Technology × ITinfinite //</i> <br> <b>Disrupt | Defend | Scale | Collaborate</b> </p> ```
+<p align="center"> <img src="https://i.ibb.co/VN7HQ4N/hacker-terminal.gif" width="90%" alt="Hacker Terminal"/> </p> <p align="center"> <i>// Offensive Technology × ITinfinite //</i> <br> <b>Disrupt | Defend | Scale | Collaborate</b> </p> 
