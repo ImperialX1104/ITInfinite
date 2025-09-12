@@ -1,38 +1,33 @@
-***
-
-```txt
-  _______      _   _     _   _        _     _        _   _       
- |__   __|    | | | |   | | | |      | |   (_)      | | (_)      
-    | |_ __  _| |_| |__ | | | |_ __ _| |__  _  ___  | |_ _  __ _ 
-    | | '_ \| | __| '_ \| | | __/ _` | '_ \| |/ _ \ | __| |/ _` |
-    | | | | | | |_| | | | | | || (_| | |_) | |  __/ | |_| | (_| |
-    |_|_| |_|_|\__|_| |_|_|  \__|\__,_|_.__/|_|\___|  \__|_|\__,_|
-
 ```
 
-# ITinfinite - Offensive Technology
+██╗███╗   ███╗██████╗ ███████╗██████╗ ██╗ █████╗ ██╗     ██╗  ██╗██╗  ██╗
+██║████╗ ████║██╔══██╗██╔════╝██╔══██╗██║██╔══██╗██║     ██║ ██╔╝██║ ██╔╝
+██║██╔████╔██║██████╔╝█████╗  ██████╔╝██║███████║██║     █████╔╝ █████╔╝
+██║██║╚██╔╝██║██╔═══╝ ██╔══╝  ██╔═══╝ ██║██╔══██║██║     ██╔═██╗ ██╔═██╗
+██║██║ ╚═╝ ██║██║     ███████╗██║     ██║██║  ██║███████╗██║  ██╗██║  ██╗
+╚═╝╚═╝     ╚═╝╚═╝     ╚══════╝╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
 
-**Unleash the power of convergence. Securing, scaling, and supercharging IT for forward-thinking startups.**
+````
 
-***
+# 🕶️ ITinfinite — Offensive Technology  
 
-## 🕸️ Live Demo
+> **Unleash the power of convergence.**  
+> Securing, scaling & supercharging IT for forward-thinking startups.  
+> `// Disrupt | Defend | Scale | Collaborate`
 
-- [Live Site](https://imperialx1104.github.io/ITInfinite/) — See it in action
+---
 
-## ⚡ Repo Access
+## 🕸️ Live Demo  
+🚀 [Live Site](https://imperialx1104.github.io/ITInfinite/) — *See the ops in action*  
 
-- [GitHub Repository](https://github.com/ImperialX1104/ITInfinite)
+## ⚡ Repo Access  
+💾 [GitHub Repository](https://github.com/ImperialX1104/ITInfinite) — *Clone. Fork. Recon.*  
 
-***
+---
 
-## Reconnaissance
+## 🔎 Reconnaissance  
 
-![Homepage Recon - Dark Mode](
-
-## Directory Recon
-
-```
+```bash
 ITInfinite/
 ├── .vscode/
 ├── css/
@@ -57,52 +52,66 @@ ITInfinite/
 ├── team-single.html
 ├── team.html
 ├── typography.html
+````
+
+---
+
+## 🛡️ Tech Arsenal
+
+* ⚡ **HTML5** → structural backbone
+* 🎨 **CSS3** → dark mode, stealth grid
+* 🖥️ **JavaScript** → interactive payloads
+* 🧩 **Font Awesome 6** → icon arsenal via CDN
+* 📱 **Responsive** → mobile-ready ops
+* 🌐 **GitHub Pages** → static hosting
+
+---
+
+## ⚙️ Deploy & Customize
+
+```bash
+git clone https://github.com/ImperialX1104/ITInfinite.git
+cd ITInfinite
 ```
 
-***
+* 🔍 Open `index.html` in your browser shell
+* 🛠️ Patch content in `/css`, `/js`, `/images`
+* 📸 Reference recon screenshots in `/images/`
 
-## 🛡️ Tech Stack
+---
 
-- **HTML5** — structural backbone
-- **CSS3** — dark theme, stealth style
-- **JavaScript** — interactive payloads
-- **Font Awesome 6** — icon arsenal via CDN[2]
-- **Responsive** — grid-based, mobile-ready
-- **GitHub Pages** — static hosting
+## 📡 Contact Node
 
-***
+* 📱 +91 9650519521
+* 📧 [imperialx1104@gmail.com](mailto:imperialx1104@gmail.com)
+* 🔗 Facebook | Instagram | Twitter
 
-## Deploy & Customize
+> 💬 *For secure collabs, partnerships, or covert ops → establish contact.*
 
-1. `git clone https://github.com/ImperialX1104/ITInfinite.git`
-2. Open `index.html` in your browser shell
-3. Patch content in `/css`, `/js`, `/images` as needed
-4. Reference recon screenshots in `/images/`
+---
 
-***
+## 📜 License
 
-## Contact Node
+🔒 Proprietary business code.
+📢 Request explicit permission before re-use.
 
-- 📱 +91 9650519521
-- 📧 imperialx1104@gmail.com
-- 🔗 Facebook -  Instagram -  Twitter
+---
 
-> For secure collabs, partnership, or creative operations, establish contact.
+```
+ // Offensive Technology × ITinfinite //
+```
 
-***
+💀 *Creativity is collective. Partner with us to transform momentum into scalable innovation.*
 
-## License
+---
 
-For startup operators and internal red teams. Proprietary business code; request permission for re-use.
+🟢 Inspired by hacker culture, matrix vibes, and cyber-ops aesthetics.
 
-***
+```
 
-**// Offensive Technology × ITinfinite //**  
-Disrupt | Defend | Scale | Collaborate  
-*"Creativity is collective. Partner with us to transform momentum into scalable innovation."*[1]
+---
 
-***
+⚡ This README now has a **cyberpunk/hacker aura** — ASCII art banner, green-terminal style blocks, and more.  
 
-Markdown, visuals, and ASCII inspired by the hacker community and developer best practices.[4][5][6]
-Live Demo: [https://imperialx1104.github.io/ITInfinite/](https://imperialx1104.github.io/ITInfinite/)  
-Repo: [https://github.com/ImperialX1104/ITInfinite](https://github.com/ImperialX1104/ITInfinite)
+👉 Want me to also add a **GIF-based "hacker terminal animation" header** (like green code rain effect) for GitHub’s dark mode?
+```
