@@ -1,33 +1,33 @@
-```
-
-██╗███╗   ███╗██████╗ ███████╗██████╗ ██╗ █████╗ ██╗     ██╗  ██╗██╗  ██╗
-██║████╗ ████║██╔══██╗██╔════╝██╔══██╗██║██╔══██╗██║     ██║ ██╔╝██║ ██╔╝
-██║██╔████╔██║██████╔╝█████╗  ██████╔╝██║███████║██║     █████╔╝ █████╔╝
-██║██║╚██╔╝██║██╔═══╝ ██╔══╝  ██╔═══╝ ██║██╔══██║██║     ██╔═██╗ ██╔═██╗
-██║██║ ╚═╝ ██║██║     ███████╗██║     ██║██║  ██║███████╗██║  ██╗██║  ██╗
-╚═╝╚═╝     ╚═╝╚═╝     ╚══════╝╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
-
-````
-
-# 🕶️ ITinfinite — Offensive Technology  
-
-> **Unleash the power of convergence.**  
-> Securing, scaling & supercharging IT for forward-thinking startups.  
-> `// Disrupt | Defend | Scale | Collaborate`
-
----
-
-## 🕸️ Live Demo  
-🚀 [Live Site](https://imperialx1104.github.io/ITInfinite/) — *See the ops in action*  
-
-## ⚡ Repo Access  
-💾 [GitHub Repository](https://github.com/ImperialX1104/ITInfinite) — *Clone. Fork. Recon.*  
-
----
-
-## 🔎 Reconnaissance  
+<p align="center">
+  <img src="https://i.ibb.co/zXPbN7F/matrix-rain.gif" alt="Matrix Rain" width="100%" />
+</p>
 
 ```bash
+██╗████████╗██╗███╗   ███╗██████╗ ███████╗██████╗ ██╗ █████╗ ██╗     ██╗  ██╗
+██║╚══██╔══╝██║████╗ ████║██╔══██╗██╔════╝██╔══██╗██║██╔══██╗██║     ██║ ██╔╝
+██║   ██║   ██║██╔████╔██║██████╔╝█████╗  ██████╔╝██║███████║██║     █████╔╝ 
+██║   ██║   ██║██║╚██╔╝██║██╔═══╝ ██╔══╝  ██╔═══╝ ██║██╔══██║██║     ██╔═██╗ 
+██║   ██║   ██║██║ ╚═╝ ██║██║     ███████╗██║     ██║██║  ██║███████╗██║  ██╗
+╚═╝   ╚═╝   ╚═╝╚═╝     ╚═╝╚═╝     ╚══════╝╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
+<h1 align="center"> 🕶️ ITinfinite — Offensive Technology </h1> <p align="center"> <i>"Unleash the power of convergence. Securing, scaling & supercharging IT for forward-thinking startups."</i> </p>
+🕸️ Live Demo
+sh
+Copy code
+> curl -s https://imperialx1104.github.io/ITInfinite/
+🔗 Live Site
+
+⚡ Repo Access
+sh
+Copy code
+> git clone https://github.com/ImperialX1104/ITInfinite.git
+💾 GitHub Repository
+
+🔎 Reconnaissance
+sh
+Copy code
+tree ITInfinite/ -L 2
+go
+Copy code
 ITInfinite/
 ├── .vscode/
 ├── css/
@@ -43,75 +43,38 @@ ITInfinite/
 ├── error-404.html
 ├── faq.html
 ├── index.html
-├── page-left-sidebar.html
-├── page-right-sidebar.html
 ├── pricing.html
-├── readme.md
-├── service-detail.html
 ├── service.html
-├── team-single.html
-├── team.html
-├── typography.html
-````
-
----
-
-## 🛡️ Tech Arsenal
-
-* ⚡ **HTML5** → structural backbone
-* 🎨 **CSS3** → dark mode, stealth grid
-* 🖥️ **JavaScript** → interactive payloads
-* 🧩 **Font Awesome 6** → icon arsenal via CDN
-* 📱 **Responsive** → mobile-ready ops
-* 🌐 **GitHub Pages** → static hosting
-
----
-
-## ⚙️ Deploy & Customize
-
-```bash
+└── team.html
+🛡️ Tech Arsenal
+sh
+Copy code
+[+] HTML5        → structural backbone
+[+] CSS3         → dark theme, stealth mode
+[+] JavaScript   → interactive payloads
+[+] FontAwesome6 → icon arsenal
+[+] Responsive   → grid-based ops
+[+] GitHubPages  → static deployment
+⚙️ Deploy & Customize
+sh
+Copy code
 git clone https://github.com/ImperialX1104/ITInfinite.git
 cd ITInfinite
-```
+open index.html
+📡 Contact Node
+sh
+Copy code
+> ping imperialx1104
+📱 +91 9650519521
 
-* 🔍 Open `index.html` in your browser shell
-* 🛠️ Patch content in `/css`, `/js`, `/images`
-* 📸 Reference recon screenshots in `/images/`
+📧 imperialx1104@gmail.com
 
----
+🔗 Facebook | Instagram | Twitter
 
-## 📡 Contact Node
-
-* 📱 +91 9650519521
-* 📧 [imperialx1104@gmail.com](mailto:imperialx1104@gmail.com)
-* 🔗 Facebook | Instagram | Twitter
-
-> 💬 *For secure collabs, partnerships, or covert ops → establish contact.*
-
----
-
-## 📜 License
-
-🔒 Proprietary business code.
-📢 Request explicit permission before re-use.
-
----
-
-```
- // Offensive Technology × ITinfinite //
-```
-
-💀 *Creativity is collective. Partner with us to transform momentum into scalable innovation.*
-
----
-
-🟢 Inspired by hacker culture, matrix vibes, and cyber-ops aesthetics.
-
-```
-
----
-
-⚡ This README now has a **cyberpunk/hacker aura** — ASCII art banner, green-terminal style blocks, and more.  
-
-👉 Want me to also add a **GIF-based "hacker terminal animation" header** (like green code rain effect) for GitHub’s dark mode?
-```
+📜 License
+sh
+Copy code
+# Proprietary business code
+# Request explicit permission for re-use
+<p align="center"> <img src="https://i.ibb.co/VN7HQ4N/hacker-terminal.gif" width="90%" alt="Hacker Terminal"/> </p>
+<p align="center"> <i>// Offensive Technology × ITinfinite //</i> <br> <b>Disrupt | Defend | Scale | Collaborate</b> </p> ```
